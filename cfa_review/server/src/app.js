@@ -9,8 +9,29 @@ import preferenceRoutes from "./routes/preferenceRoutes.js";
 import matchingRoutes from "./routes/matchingRoutes.js";
 import movieRoutes from "./routes/movieRoutes.js";
 import errorMiddleware from "./middleware/errorMiddleware.js";
-
+import connectDB from "./config/db.js";
 const app = express();
+let dbConnectionPromise;
+
+app.use(async (req, res, next) => {
+  try {
+    if (!dbConnectionPromise) {
+      dbConnectionPromise = connectDB().catch((error) => {
+        dbConnectionPromise = null;
+        throw error;
+      });
+    }
+
+    await dbConnectionPromise;
+    next();
+  } catch (error) {
+    console.error("MongoDB connection failed:", error.message);
+    res.status(503).json({
+      success: false,
+      message: "Database connection unavailable",
+    });
+  }
+});
 const allowedOrigins = ("https://client-lovat-two-11.vercel.app")
   .split(",").map((origin) => origin.trim()).filter(Boolean);
 
