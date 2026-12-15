@@ -1,0 +1,476 @@
+
+/* ================================
+   RELEASES PAGE
+================================ */
+
+.releases-page {
+  width: 100%;
+  background: #050608;
+  color: #f5f5f5;
+  overflow: hidden;
+}
+
+/* Releases section */
+
+.releases-section {
+  min-height: 790px;
+  padding: 65px 8% 100px;
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(105, 0, 22, 0.17),
+      transparent 55%
+    ),
+    linear-gradient(145deg, #090b14, #020204 65%);
+}
+
+.releases-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.releases-eyebrow {
+  display: block;
+  color: #ff4055;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.releases-heading h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #f5f5f5;
+}
+
+.releases-heading h1 span {
+  color: #f00032;
+}
+
+.releases-heading > p {
+  color: #c3c3cf;
+  font-size: 19px;
+  margin-top: 18px;
+  letter-spacing: 1px;
+}
+
+.heading-line {
+  width: 75px;
+  height: 3px;
+  background: #f00032;
+  margin: 25px auto 0;
+  border-radius: 10px;
+}
+
+/* Movie cards */
+
+.release-movies {
+  max-width: 1350px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.release-card {
+  text-align: center;
+  min-width: 0;
+  transition: transform 0.3s ease;
+}
+
+.release-card:hover {
+  transform: translateY(-9px);
+}
+
+.release-poster {
+  height: 340px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #171014;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+}
+
+.release-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.release-card:hover .release-poster img {
+  transform: scale(1.07);
+}
+
+.poster-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 50%,
+    rgba(0, 0, 0, 0.6)
+  );
+}
+
+.poster-tag {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: #ed002d;
+  color: white;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.release-card h3 {
+  margin: 18px 0 9px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.release-card > p {
+  margin: 0;
+  color: #a9b6d0;
+  font-family: Georgia, serif;
+  font-size: 15px;
+}
+
+/* ================================
+   FOOTER
+================================ */
+
+.cinema-footer {
+  position: relative;
+  background:
+    radial-gradient(
+      circle at 15% 50%,
+      rgba(120, 0, 0, 0.12),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 90% 70%,
+      rgba(100, 0, 0, 0.10),
+      transparent 30%
+    ),
+    #030303;
+  border-top: 2px solid #a90017;
+  padding: 75px 10% 30px;
+  overflow: hidden;
+}
+
+/* Decorative cinema symbols */
+
+.cinema-footer::before {
+  content: "▦     ☆       ▣       ♧       ▦";
+  position: absolute;
+  inset: 30px 0 auto;
+  color: rgba(220, 0, 30, 0.09);
+  font-size: 45px;
+  letter-spacing: 90px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* Footer columns */
+
+.footer-main {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr 0.8fr 1.2fr;
+  gap: 65px;
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+/* Brand */
+
+.footer-brand-section {
+  max-width: 330px;
+}
+
+.footer-logo-icon {
+  width: 70px;
+  height: 70px;
+  border: 1.5px solid #ed002d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 31px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 24px rgba(255, 0, 35, 0.35);
+}
+
+.footer-brand-section h2 {
+  font-size: 31px;
+  margin: 0 0 10px;
+  color: white;
+  font-weight: 900;
+}
+
+.footer-brand-section h2 span {
+  color: #ed002d;
+}
+
+.footer-brand-section > p {
+  color: #9298a5;
+  line-height: 1.8;
+  font-size: 16px;
+  margin: 0 0 25px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 17px;
+}
+
+.footer-socials a {
+  width: 55px;
+  height: 55px;
+  border: 1px solid #263448;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #a9b2c0;
+  font-size: 25px;
+  transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+  background: #ed002d;
+  border-color: #ed002d;
+  color: white;
+  transform: translateY(-5px);
+}
+
+/* Footer links */
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-column h3 {
+  color: #f00020;
+  font-size: 22px;
+  font-weight: 800;
+  margin: 5px 0 17px;
+  white-space: nowrap;
+}
+
+.footer-column > a {
+  width: fit-content;
+  color: #9299a8;
+  text-decoration: none;
+  font-size: 16px;
+  transition: all 0.25s ease;
+}
+
+.footer-column > a:hover {
+  color: #ff304d;
+  padding-left: 6px;
+}
+
+/* Contact details */
+
+.footer-contact {
+  gap: 22px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.contact-item span {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border: 1px solid #ed002d;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff173d;
+  font-size: 23px;
+}
+
+.contact-item p {
+  color: #9299a8;
+  font-size: 15px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Footer divider */
+
+.footer-divider {
+  position: relative;
+  height: 1px;
+  background: rgba(230, 0, 30, 0.45);
+  margin: 75px auto 45px;
+  max-width: 1450px;
+}
+
+.footer-divider span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 52px;
+  height: 52px;
+  background: #030303;
+  border: 1px solid #ed002d;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ed002d;
+  font-size: 25px;
+}
+
+/* Bottom footer */
+
+.footer-bottom {
+  max-width: 1450px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-bottom > p {
+  color: #737d8e;
+  font-size: 15px;
+}
+
+.footer-bottom strong {
+  color: #9299a8;
+  margin-left: 5px;
+}
+
+.footer-policies {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-policies a {
+  color: #737d8e;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-policies a:hover {
+  color: #ff304d;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1100px) {
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 55px;
+  }
+
+  .release-movies {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 700px;
+  }
+}
+
+@media (max-width: 650px) {
+  .releases-section {
+    padding: 55px 6% 70px;
+  }
+
+  .releases-heading h1 {
+    font-size: 39px;
+  }
+
+  .releases-heading > p {
+    font-size: 15px;
+  }
+
+  .release-movies {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 14px;
+  }
+
+  .release-poster {
+    height: 240px;
+  }
+
+  .release-card h3 {
+    font-size: 15px;
+  }
+
+  .release-card > p {
+    font-size: 13px;
+  }
+
+  .cinema-footer {
+    padding: 55px 7% 25px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .footer-brand-section {
+    max-width: 100%;
+  }
+
+  .footer-column h3 {
+    font-size: 20px;
+  }
+
+  .footer-divider {
+    margin: 55px auto 35px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .footer-policies {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .release-poster {
+    height: 200px;
+  }
+
+  .poster-tag {
+    font-size: 8px;
+    padding: 6px 8px;
+  }
+}

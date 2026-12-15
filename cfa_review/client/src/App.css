@@ -1,0 +1,219 @@
+
+/* COMPACT NAVBAR */
+
+.navbar {
+  position: absolute;
+  z-index: 1000;
+  top: 22px;
+  left: 1.1%;
+  width: 97.8%;
+  padding: 0 4%;
+  border-radius: 45px;
+  background: rgba(0, 0, 0, 0.96);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.nav-container {
+  max-width: 1350px;
+  height: 74px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: none;
+  background: none;
+  color: #ff707b;
+  white-space: nowrap;
+}
+
+.brand-icon {
+  width: 43px;
+  height: 43px;
+  border: 1.5px solid #ff1029;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  color: #ff263b;
+}
+
+.brand-name {
+  font-family: 'Pacifico', cursive !important;
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: -0.5px;
+  color: #ff707b;
+  white-space: nowrap;
+}
+
+.brand-highlight {
+  font-family: 'Pacifico', cursive !important;
+  color: #ff707b;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 5px;
+  border-radius: 40px;
+  background: #080808;
+}
+
+.nav-button {
+  border: none;
+  border-radius: 30px;
+  padding: 13px 18px;
+  background: transparent;
+  color: #d2d0d8;
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+  transition: 0.25s ease;
+}
+
+.nav-button:hover,
+.nav-button.active {
+  background: #210c0d;
+  color: #fff;
+}
+
+.nav-button.active::after {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 3px;
+  margin-left: 9px;
+  vertical-align: middle;
+  border-radius: 5px;
+  background: #ff3347;
+}
+
+.nav-logout {
+  padding: 11px 18px;
+  border: 1px solid #39455d;
+  border-radius: 25px;
+  background: #202b40;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.nav-logout:hover {
+  background: #303e59;
+}
+
+/* =========================================
+   NAVBAR - BALANCED SIZE
+========================================= */
+
+.navbar {
+  top: 28px;
+  left: 1.1%;
+  width: 97.8%;
+  padding: 0 5%;
+  border-radius: 55px;
+}
+
+.nav-container {
+  max-width: 1450px;
+  height: 75px;
+  gap: 25px;
+}
+
+.brand {
+  gap: 14px;
+}
+
+.brand-icon {
+  width: 54px;
+  height: 54px;
+  font-size: 24px;
+}
+
+.brand-name {
+  font-size: 25px;
+}
+
+.nav-links {
+  gap: 6px;
+  padding: 8px;
+}
+
+.nav-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.nav-button.active::after {
+  width: 15px;
+  height: 3px;
+  margin-left: 12px;
+}
+
+.nav-logout {
+  padding: 14px 25px;
+  font-size: 15px;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .nav-container {
+    height: 80px;
+  }
+
+  .brand-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .brand-name {
+    font-size: 21px;
+  }
+
+  .nav-button {
+    padding: 14px 12px;
+    font-size: 13px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .navbar {
+    top: 10px;
+    left: 2%;
+    width: 96%;
+    padding: 0 3%;
+  }
+
+  .nav-container {
+    height: auto;
+    padding: 12px 0;
+    flex-wrap: wrap;
+  }
+
+  .brand-name {
+    font-size: 19px;
+  }
+
+  .nav-button {
+    padding: 12px;
+    font-size: 12px;
+  }
+
+  .nav-logout {
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+}
