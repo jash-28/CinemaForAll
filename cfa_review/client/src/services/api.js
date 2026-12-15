@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const baseURL = (import.meta.env.VITE_API_URL || "http://localhost:5001/api").replace(/\/$/, "");
+const baseURL = ("https://server-two-nu-26.vercel.app/").replace(/\/$/, "");
 const api = axios.create({ baseURL, timeout: 15000, headers: { "Content-Type": "application/json" } });
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem("token");
