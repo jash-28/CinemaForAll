@@ -11,7 +11,7 @@ import movieRoutes from "./routes/movieRoutes.js";
 import errorMiddleware from "./middleware/errorMiddleware.js";
 
 const app = express();
-const allowedOrigins = (process.env.CLIENT_URL || "http://localhost:5173")
+const allowedOrigins = ("https://client-lovat-two-11.vercel.app")
   .split(",").map((origin) => origin.trim()).filter(Boolean);
 
 app.use(cors({
